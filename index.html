@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gated // Enterprise</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          },
+          colors: {
+            slate: {
+              950: '#0a0f1a',
+            }
+          },
+          letterSpacing: {
+            'widest-xl': '0.25em',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    html { scroll-behavior: smooth; }
+    .nav-link {
+      position: relative;
+      padding-bottom: 2px;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: #000;
+      transition: width 0.25s ease;
+    }
+    .nav-link:hover::after { width: 100%; }
+    .btn-primary {
+      display: inline-block;
+      background: #000;
+      color: #fff;
+      padding: 0.75rem 2rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border: 1px solid #000;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .btn-primary:hover { background: #fff; color: #000; }
+    .btn-secondary {
+      display: inline-block;
+      background: #fff;
+      color: #000;
+      padding: 0.75rem 2rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border: 1px solid #000;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .btn-secondary:hover { background: #000; color: #fff; }
+    .pillar { border-top: 1px solid #000; }
+    .pillar-index {
+      font-size: 0.6875rem;
+      font-weight: 300;
+      letter-spacing: 0.2em;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+
+  <!-- ============================================================
+       HEADER / NAV
+  ============================================================ -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-8 lg:px-16">
+      <nav class="flex items-center justify-between h-16">
+
+        <!-- Brand -->
+        <a href="#" class="flex items-center gap-0">
+          <span class="text-sm font-800 tracking-widest uppercase text-black" style="font-weight:800; letter-spacing:0.18em;">GATED</span>
+          <span class="text-sm font-100 tracking-widest text-gray-400 mx-2" style="font-weight:100;">//</span>
+          <span class="text-sm font-800 tracking-widest uppercase text-black" style="font-weight:800; letter-spacing:0.18em;">ENTERPRISE</span>
+        </a>
+
+        <!-- Nav Links -->
+        <div class="hidden md:flex items-center gap-10">
+          <a href="#services" class="nav-link text-xs font-medium tracking-widest uppercase text-gray-600 hover:text-black transition-colors">Services</a>
+          <a href="#competencies" class="nav-link text-xs font-medium tracking-widest uppercase text-gray-600 hover:text-black transition-colors">Competencies</a>
+          <a href="#contact" class="nav-link text-xs font-medium tracking-widest uppercase text-gray-600 hover:text-black transition-colors">Contact</a>
+          <a href="#contact" class="btn-primary text-xs">Engage</a>
+        </div>
+
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section id="services" class="min-h-screen flex flex-col justify-center pt-16">
+    <div class="max-w-7xl mx-auto px-8 lg:px-16 w-full">
+
+      <!-- Thin top rule with label -->
+      <div class="flex items-center gap-6 mb-20">
+        <span class="text-xs font-light tracking-widest uppercase text-gray-400" style="letter-spacing:0.22em;">Infrastructure · Autonomy · Scale</span>
+        <div class="flex-1 h-px bg-gray-200"></div>
+        <span class="text-xs font-light tracking-widest text-gray-300">EST. 2024</span>
+      </div>
+
+      <!-- Hero headline -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-24">
+
+        <div class="lg:col-span-8">
+          <p class="text-xs font-medium tracking-widest uppercase text-gray-400 mb-8" style="letter-spacing:0.2em;">Strategic Technical Advisory</p>
+          <h1 class="leading-none mb-0" style="line-height:1.0;">
+            <span class="block text-6xl lg:text-8xl font-thin text-gray-300 tracking-tight">Architecting</span>
+            <span class="block text-6xl lg:text-8xl font-black text-black tracking-tight">Scalable</span>
+            <span class="block text-6xl lg:text-8xl font-thin text-gray-300 tracking-tight">Solutions &</span>
+            <span class="block text-6xl lg:text-8xl font-black text-black tracking-tight">Autonomous</span>
+            <span class="block text-6xl lg:text-8xl font-thin text-gray-300 tracking-tight">Operations.</span>
+          </h1>
+        </div>
+
+        <div class="lg:col-span-4 lg:pb-4">
+          <p class="text-sm font-light text-gray-500 leading-relaxed mb-10" style="max-width:320px;">
+            We embed directly into your technical layer — designing, building, and operating the infrastructure enterprises run on. No surface-level consulting. No slide decks. Execution only.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#contact" class="btn-primary">Schedule a Brief</a>
+            <a href="#competencies" class="btn-secondary">View Capabilities</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Horizontal stats bar -->
+      <div class="border-t border-b border-gray-200 py-8 grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div>
+          <p class="text-3xl font-black text-black mb-1">150+</p>
+          <p class="text-xs font-light tracking-widest uppercase text-gray-400">Orgs Architected</p>
+        </div>
+        <div>
+          <p class="text-3xl font-black text-black mb-1">$40M+</p>
+          <p class="text-xs font-light tracking-widest uppercase text-gray-400">Revenue Unlocked</p>
+        </div>
+        <div>
+          <p class="text-3xl font-black text-black mb-1">12</p>
+          <p class="text-xs font-light tracking-widest uppercase text-gray-400">Industry Verticals</p>
+        </div>
+        <div>
+          <p class="text-3xl font-black text-black mb-1">100%</p>
+          <p class="text-xs font-light tracking-widest uppercase text-gray-400">Embedded Model</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SUBSTANCE GRID — CORE COMPETENCIES
+  ============================================================ -->
+  <section id="competencies" class="py-40">
+    <div class="max-w-7xl mx-auto px-8 lg:px-16">
+
+      <!-- Section label -->
+      <div class="flex items-center gap-6 mb-20">
+        <div class="w-8 h-px bg-black"></div>
+        <p class="text-xs font-medium tracking-widest uppercase text-black" style="letter-spacing:0.22em;">Core Competencies</p>
+        <div class="flex-1 h-px bg-gray-200"></div>
+      </div>
+
+      <!-- Three-column grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-0">
+
+        <!-- Pillar 01 — Salesforce Infrastructure -->
+        <div class="pillar md:border-r border-gray-200 pt-10 pb-16 pr-0 md:pr-12">
+          <div class="flex items-start justify-between mb-10">
+            <span class="pillar-index">01</span>
+            <div class="w-6 h-px bg-black mt-2"></div>
+          </div>
+          <h3 class="text-xs font-semibold tracking-widest uppercase text-black mb-4" style="letter-spacing:0.18em;">Salesforce Infrastructure</h3>
+          <p class="text-xs font-light tracking-widest uppercase text-gray-400 mb-8">Apex · LWC · Flows · CPQ</p>
+          <p class="text-sm font-light text-gray-600 leading-relaxed mb-8">
+            We build the CRM systems revenue orgs actually run on. From ground-up Org architecture to complex multi-cloud integrations, our engineers write production Apex and Lightning Web Components that eliminate technical debt and scale with your pipeline — not against it.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Complex Apex triggers, batch jobs & async processing</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Custom LWC component libraries & UI frameworks</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Agentforce, CPQ, Revenue Cloud implementations</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Org health audits & technical debt remediation</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Pillar 02 — Autonomous Operations -->
+        <div class="pillar md:border-r border-gray-200 pt-10 pb-16 px-0 md:px-12">
+          <div class="flex items-start justify-between mb-10">
+            <span class="pillar-index">02</span>
+            <div class="w-6 h-px bg-black mt-2"></div>
+          </div>
+          <h3 class="text-xs font-semibold tracking-widest uppercase text-black mb-4" style="letter-spacing:0.18em;">Autonomous Operations</h3>
+          <p class="text-xs font-light tracking-widest uppercase text-gray-400 mb-8">AI Agents · Headless Nodes · Orchestration</p>
+          <p class="text-sm font-light text-gray-600 leading-relaxed mb-8">
+            We design and deploy headless autonomous agent infrastructure that executes business processes end-to-end — without human intervention. From SDR workflows to revenue operations, we turn repetitive knowledge work into deterministic machine output.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Autonomous SDR agents & outbound orchestration</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Headless server node architecture & management</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">AI-native workflow design & process automation</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">LLM integration, prompt engineering & agent tooling</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Pillar 03 — Data Solutions -->
+        <div class="pillar pt-10 pb-16 pl-0 md:pl-12">
+          <div class="flex items-start justify-between mb-10">
+            <span class="pillar-index">03</span>
+            <div class="w-6 h-px bg-black mt-2"></div>
+          </div>
+          <h3 class="text-xs font-semibold tracking-widest uppercase text-black mb-4" style="letter-spacing:0.18em;">Data Solutions</h3>
+          <p class="text-xs font-light tracking-widest uppercase text-gray-400 mb-8">Architecture · Pipelines · Intelligence</p>
+          <p class="text-sm font-light text-gray-600 leading-relaxed mb-8">
+            Data is only an asset when it moves correctly. We architect the pipelines, warehouses, and intelligence layers that transform raw operational data into clean, actionable signal — and wire it directly into the systems your teams actually use.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Data warehouse architecture & ETL pipeline design</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Salesforce Data Cloud & CDP implementations</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Revenue analytics, forecasting & BI tooling</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-1 h-1 bg-black rounded-full mt-2 flex-shrink-0"></span>
+              <span class="text-xs font-light text-gray-500">Cross-system data integrity & governance frameworks</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT / ENGAGE SECTION
+  ============================================================ -->
+  <section id="contact" class="border-t border-gray-200 py-40">
+    <div class="max-w-7xl mx-auto px-8 lg:px-16">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+
+        <div class="lg:col-span-7">
+          <p class="text-xs font-medium tracking-widest uppercase text-gray-400 mb-8" style="letter-spacing:0.22em;">Engagement</p>
+          <h2 class="leading-tight mb-6">
+            <span class="block text-5xl lg:text-6xl font-thin text-gray-300">Work with</span>
+            <span class="block text-5xl lg:text-6xl font-black text-black">engineers,</span>
+            <span class="block text-5xl lg:text-6xl font-thin text-gray-300">not account</span>
+            <span class="block text-5xl lg:text-6xl font-black text-black">managers.</span>
+          </h2>
+          <p class="text-sm font-light text-gray-500 leading-relaxed" style="max-width:480px;">
+            Every engagement is direct. You get senior technical resources from day one — no bait-and-switch, no offshore handoffs. If the architecture matters to you, it matters to us.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="border border-gray-200 p-10">
+            <p class="text-xs font-medium tracking-widest uppercase text-black mb-8" style="letter-spacing:0.18em;">Start a Conversation</p>
+            <div class="space-y-6">
+              <div>
+                <label class="block text-xs font-light tracking-widest uppercase text-gray-400 mb-2">Name</label>
+                <input type="text" placeholder="Your name" class="w-full border border-gray-200 px-4 py-3 text-sm font-light text-gray-900 placeholder-gray-300 focus:outline-none focus:border-black transition-colors" />
+              </div>
+              <div>
+                <label class="block text-xs font-light tracking-widest uppercase text-gray-400 mb-2">Company Email</label>
+                <input type="email" placeholder="you@company.com" class="w-full border border-gray-200 px-4 py-3 text-sm font-light text-gray-900 placeholder-gray-300 focus:outline-none focus:border-black transition-colors" />
+              </div>
+              <div>
+                <label class="block text-xs font-light tracking-widest uppercase text-gray-400 mb-2">What are you building?</label>
+                <textarea rows="3" placeholder="Brief context on your technical challenge..." class="w-full border border-gray-200 px-4 py-3 text-sm font-light text-gray-900 placeholder-gray-300 focus:outline-none focus:border-black transition-colors resize-none"></textarea>
+              </div>
+              <a href="mailto:info@gatedenterprise.com" class="btn-primary w-full text-center block">Request a Technical Brief</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="border-t border-gray-200 py-10">
+    <div class="max-w-7xl mx-auto px-8 lg:px-16 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="text-xs font-800 tracking-widest uppercase text-black" style="font-weight:800; letter-spacing:0.18em;">GATED</span>
+        <span class="text-xs font-100 text-gray-400 mx-1" style="font-weight:100;">//</span>
+        <span class="text-xs font-800 tracking-widest uppercase text-black" style="font-weight:800; letter-spacing:0.18em;">ENTERPRISE</span>
+      </div>
+      <p class="text-xs font-light text-gray-400">© 2024 Gated Enterprise. All rights reserved.</p>
+      <div class="flex items-center gap-8">
+        <a href="mailto:info@gatedenterprise.com" class="text-xs font-light text-gray-400 hover:text-black transition-colors">info@gatedenterprise.com</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
